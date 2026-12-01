@@ -93,7 +93,11 @@ Open [http://localhost:8000](http://localhost:8000) and create a student account
 └── index.php        Public landing page
 ```
 
-## 📄 License`r`n`r`nThis project is licensed under the MIT License. See [LICENSE](LICENSE) for details.`r`n`r`n## 🔐 Local files and privacy
+## 📄 License
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE) for details.
+
+## 🔐 Local files and privacy
 
 `config/database.php`, `.env` files, dependencies, and runtime uploads are ignored by Git. Create your own database configuration locally and never commit database credentials or personal data.
 
@@ -104,4 +108,5 @@ Open [http://localhost:8000](http://localhost:8000) and create a student account
 Made for campus communities, one found item at a time. 💚
 
 </div>
+
 
