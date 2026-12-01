@@ -1,0 +1,18 @@
+# Dependencies and generated files
+/vendor/
+/react-app/node_modules/
+/react-app/dist/
+
+# Local uploads and runtime data
+/uploads/
+
+# Local configuration may contain credentials
+/config/*.php
+.env
+.env.*
+
+# Editor and operating system files
+.vscode/
+.idea/
+.DS_Store
+*.log
