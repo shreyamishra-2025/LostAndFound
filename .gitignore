@@ -6,8 +6,8 @@
 # Local uploads and runtime data
 /uploads/
 
-# Local configuration may contain credentials
-/config/*.php
+# Local secrets
+/config/database.php
 .env
 .env.*
 
