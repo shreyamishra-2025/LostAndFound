@@ -9,7 +9,7 @@ A campus community portal for reporting lost items, sharing found belongings, br
 ![PHP](https://img.shields.io/badge/PHP-MongoDB%20driver-777BB4?logo=php&logoColor=white)
 ![Database](https://img.shields.io/badge/Database-MongoDB-47A248?logo=mongodb&logoColor=white)
 ![Frontend](https://img.shields.io/badge/UI-React%20%2B%20Vite-61DAFB?logo=react&logoColor=20232A)
-![License](https://img.shields.io/badge/License-Unlicensed-lightgrey)
+![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)
 
 </div>
 
@@ -93,7 +93,7 @@ Open [http://localhost:8000](http://localhost:8000) and create a student account
 └── index.php        Public landing page
 ```
 
-## 🔐 Local files and privacy
+## 📄 License`r`n`r`nThis project is licensed under the MIT License. See [LICENSE](LICENSE) for details.`r`n`r`n## 🔐 Local files and privacy
 
 `config/database.php`, `.env` files, dependencies, and runtime uploads are ignored by Git. Create your own database configuration locally and never commit database credentials or personal data.
 
@@ -104,3 +104,4 @@ Open [http://localhost:8000](http://localhost:8000) and create a student account
 Made for campus communities, one found item at a time. 💚
 
 </div>
+
